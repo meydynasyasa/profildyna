@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Profil</title>
+
+<link rel="stylesheet" href="dynapjbl.css">
+
+</head>
+
+<body>
+
+<header>
+    <nav>
+
+        <h2 class="logo">My Portfolio</h2>
+
+        <ul>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#tentangsaya">Tentang Saya</a></li>
+            <li><a href="#formdiri">Form Diri</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<section class="home" id="portfolio">
+
+    <div class="overlay"></div>
+
+    <div class="home-content">
+
+        <img src="dyna.jpeg" alt="Foto Profil">
+
+        <h1>
+            Halo, Saya
+            <span>Meydyna Aisya Aljoedeta</span>
+        </h1>
+
+        <p>
+            Selamat datang di website portfolio sederhana saya.
+            Website ini berisi profil diri dan informasi singkat tentang saya.
+        </p>
+
+        <a href="#formdiri" class="btn">Isi Form</a>
+
+    </div>
+
+</section>
+
+<section class="beranda" id="tentangsaya">
+
+    <h1>Tentang Saya</h1>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h3>👤 Profil</h3>
+
+            <p>
+                Saya adalah siswi SMKN 1 Purbalingga
+                yang sedang menempuh pendidikan pada
+                jurusan Rekayasa Perangkat Lunak (RPL).
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🎯 Tujuan</h3>
+
+            <p>
+                Menjadi programmer kreatif dan mampu
+                membuat website modern serta menarik.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>💡 Hobi</h3>
+
+            <p>
+                Travelling, Cooking, Dance, dan Coding
+                adalah hobi yang saya sukai.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="sosial">
+
+        <h3>📱 Sosial Media</h3>
+
+        <p>Instagram : @jdyesya</p>
+
+        <p>Email : dynaaljoedeta@gmail.com</p>
+
+    </div>
+
+</section>
+
+<section class="kontak" id="formdiri">
+
+    <h1>Form Profil Diri</h1>
+
+    <!-- Notifikasi -->
+    <div id="notif"></div>
+
+    <form id="profilForm">
+
+        <input
+            type="text"
+            id="nama"
+            placeholder="Nama Lengkap"
+            required
+        >
+
+        <textarea
+            id="alamat"
+            placeholder="Alamat"
+            required
+        ></textarea>
+
+        <input
+            type="text"
+            id="tempatLahir"
+            placeholder="Tempat Lahir"
+            required
+        >
+
+        <input
+            type="date"
+            id="tanggalLahir"
+            required
+        >
+
+        <input
+            type="tel"
+            id="hp"
+            placeholder="Nomor HP"
+            required
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email"
+            required
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            required
+        >
+
+        <div class="radio-group">
+
+            <p>Jenis Kelamin :</p>
+
+            <label>
+                <input
+                    type="radio"
+                    name="jk"
+                    value="Laki-laki"
+                    required
+                >
+                Laki-laki
+            </label>
+
+            <label>
+                <input
+                    type="radio"
+                    name="jk"
+                    value="Perempuan"
+                >
+                Perempuan
+            </label>
+
+        </div>
+
+        <div class="radio-group">
+
+            <p>Hobi :</p>
+
+            <label>
+                <input
+                    type="checkbox"
+                    name="hobi"
+                    value="Travelling"
+                >
+                Travelling
+            </label>
+
+            <label>
+                <input
+                    type="checkbox"
+                    name="hobi"
+                    value="Cooking"
+                >
+                Cooking
+            </label>
+
+            <label>
+                <input
+                    type="checkbox"
+                    name="hobi"
+                    value="Dance"
+                >
+                Dance
+            </label>
+
+            <label>
+                <input
+                    type="checkbox"
+                    name="hobi"
+                    value="Coding"
+                >
+                Coding
+            </label>
+
+        </div>
+
+        <select id="agama" required>
+
+            <option value="">
+                Pilih Agama
+            </option>
+
+            <option>Islam</option>
+
+            <option>Kristen</option>
+
+            <option>Katolik</option>
+
+            <option>Hindu</option>
+
+            <option>Buddha</option>
+
+            <option>Konghucu</option>
+
+        </select>
+
+        <button type="submit">
+            Simpan
+        </button>
+
+    </form>
+
+    <div id="hasilKomentar"></div>
+
+</section>
+
+<script src="dyna.js"></script>
+
+</body>
+</html>
